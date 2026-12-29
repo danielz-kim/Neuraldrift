@@ -457,6 +457,15 @@ function App() {
         <p className="headphone-warning">
           Use headphones or earphones for best effect.
         </p>
+        <a
+          className="coffee-btn"
+          href="https://buy.stripe.com/14A9ATcst2Y00py9A17kc00"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 11h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM17 12h1.5a2.5 2.5 0 0 1 0 5H17" /><path d="M8.5 7.5c-1-1.3 1-2.2 0-3.5M12.5 7.5c-1-1.3 1-2.2 0-3.5" /></svg>
+          Buy me a coffee
+        </a>
       </ScrollReveal>
     </div>
   );

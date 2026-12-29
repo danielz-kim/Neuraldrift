@@ -858,6 +858,27 @@ body {
 /* Footer */
 .app-section-footer {
   align-items: center;
+  gap: 1.5rem;
+}
+
+.coffee-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.625rem 1.375rem;
+  font-size: 0.875rem;
+  letter-spacing: -0.01em;
+  color: #1d1d1f;
+  text-decoration: none;
+  border: 1px solid #1d1d1f;
+  border-radius: 980px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.coffee-btn:hover {
+  background: #1d1d1f;
+  color: #ffffff;
 }
 
 .headphone-warning {
